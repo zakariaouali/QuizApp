@@ -14,13 +14,20 @@
     android:fitsSystemWindows="true"
     android:orientation="vertical">
 
-    <!-- Barre d'outils avec le titre et le menu d'options -->
+    <!-- Barre d'outils avec le logo et le menu d'options -->
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/toolbar"
         style="@style/QuizToolbar"
         android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        app:title="@string/app_name" />
+        android:layout_height="?attr/actionBarSize">
+
+        <!-- Logo affiché à la place du titre -->
+        <ImageView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/logo" />
+    </com.google.android.material.appbar.MaterialToolbar>
 
     <!-- Contenu défilant (utile en mode paysage) -->
     <ScrollView

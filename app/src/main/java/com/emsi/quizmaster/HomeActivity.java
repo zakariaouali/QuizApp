@@ -46,9 +46,10 @@ public class HomeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home);
 
-        // 1. La Toolbar devient la barre d'action (affiche le titre et le menu)
+        // 1. La Toolbar devient la barre d'action (affiche le logo et le menu)
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
+        getSupportActionBar().setDisplayShowTitleEnabled(false); // le logo remplace le titre
 
         // 2. Récupérer les composants
         editPseudo = findViewById(R.id.editPseudo);
