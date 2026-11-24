@@ -47,7 +47,11 @@
 
     <!-- Boîtes de dialogue -->
     <string name="about_title">À propos de QuizMaster</string>
-    <string name="about_message">QuizMaster est un jeu de culture générale : choisis une catégorie et un niveau, réponds aux questions et grimpe dans le classement.\n\nProjet de Développement Mobile – EMSI 2026-2027.</string>
+    <string name="about_message">QuizMaster est un jeu de culture générale : choisis une catégorie et un niveau, réponds aux questions et grimpe dans le classement.\n\nDéveloppé par :\n• AIT AHMAD OUALI Zakaria\n• AGHAMRI Badreddine\n• AZEROUAL Fatima Ezzahra\n• EL AZIZ Amira\n\nProjet de Développement Mobile – EMSI 2026-2027\nGroupe 2 – Encadré par Pr. OUSSAHI Salma</string>
+
+    <!-- Écran de démarrage -->
+    <string name="splash_tagline">Teste ta culture générale</string>
+    <string name="splash_footer">EMSI · Développement Mobile 2026-2027</string>
     <string name="quit_title">Quitter QuizMaster ?</string>
     <string name="quit_message">Ta progression dans cette session ne sera pas conservée.</string>
     <string name="btn_ok">OK</string>

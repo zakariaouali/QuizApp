@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : level_easy_text.xml
+ Description : Texte et points du niveau Facile : colorés si choisi, gris sinon
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/level_easy_dark" android:state_checked="true" />
+    <item android:color="@color/text_secondary" />
+</selector>

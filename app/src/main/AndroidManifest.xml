@@ -11,15 +11,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.QuizMaster">
 
-        <!-- Écran d'accueil : premier écran affiché au lancement -->
+        <!-- Écran de démarrage : premier écran affiché au lancement -->
         <activity
-            android:name=".HomeActivity"
-            android:exported="true">
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.QuizMaster.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Écran d'accueil : ouvert par l'écran de démarrage -->
+        <activity android:name=".HomeActivity" />
 
         <!-- Les autres écrans : parentActivityName active la flèche retour -->
         <activity

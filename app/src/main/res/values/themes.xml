@@ -25,6 +25,14 @@
         <item name="android:navigationBarColor">@color/bg</item>
     </style>
 
+    <!-- Thème de l'écran de démarrage : tout en bleu, sans barre d'état claire -->
+    <style name="Theme.QuizMaster.Splash">
+        <item name="android:windowBackground">@color/ic_launcher_bg</item>
+        <item name="android:statusBarColor">@color/ic_launcher_bg</item>
+        <item name="android:navigationBarColor">@color/ic_launcher_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
     <!-- Style commun des barres d'outils (Toolbar) -->
     <style name="QuizToolbar">
         <item name="android:background">@color/bg</item>

@@ -36,6 +36,17 @@
     <color name="cat_sport">#F2547D</color>
     <color name="cat_sport_dark">#CC3159</color>
 
+    <!-- Niveaux : couleur + version foncée (bord 3D, texte) + version très claire (fond) -->
+    <color name="level_easy">#22B36B</color>
+    <color name="level_easy_dark">#168A50</color>
+    <color name="level_easy_soft">#E7F8EF</color>
+    <color name="level_medium">#FF8A3D</color>
+    <color name="level_medium_dark">#D9661A</color>
+    <color name="level_medium_soft">#FFF1E6</color>
+    <color name="level_hard">#E5484D</color>
+    <color name="level_hard_dark">#C1272D</color>
+    <color name="level_hard_soft">#FDECEC</color>
+
     <!-- Fond de l'icône de l'application (même bleu que le logo) -->
     <color name="ic_launcher_bg">#2F54FB</color>
 

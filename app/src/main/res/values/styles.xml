@@ -80,19 +80,17 @@
         <item name="android:textSize">12sp</item>
     </style>
 
-    <!-- Bouton de niveau (RadioButton sans le rond, avec des points de difficulté) -->
+    <!-- Bouton de niveau (RadioButton sans le rond, avec des points de difficulté).
+         Le fond et la couleur du texte sont donnés dans le layout (une couleur par niveau). -->
     <style name="LevelChip">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">68dp</item>
         <item name="android:layout_weight">1</item>
         <item name="android:button">@null</item>
-        <item name="android:background">@drawable/bg_level_chip</item>
         <item name="android:gravity">center</item>
         <item name="android:paddingTop">10dp</item>
         <item name="android:paddingBottom">14dp</item>
         <item name="android:drawablePadding">6dp</item>
-        <item name="android:drawableTint">@color/level_text</item>
-        <item name="android:textColor">@color/level_text</item>
         <item name="android:textSize">15sp</item>
         <item name="android:textStyle">bold</item>
     </style>

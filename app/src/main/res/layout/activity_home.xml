@@ -257,25 +257,37 @@
                 android:checkedButton="@id/radioEasy"
                 android:orientation="horizontal">
 
+                <!-- Facile : vert -->
                 <RadioButton
                     android:id="@+id/radioEasy"
                     style="@style/LevelChip"
+                    android:background="@drawable/bg_level_easy"
                     android:drawableTop="@drawable/ic_level_1"
-                    android:text="@string/level_easy" />
+                    android:drawableTint="@color/level_easy_text"
+                    android:text="@string/level_easy"
+                    android:textColor="@color/level_easy_text" />
 
+                <!-- Moyen : orange -->
                 <RadioButton
                     android:id="@+id/radioMedium"
                     style="@style/LevelChip"
                     android:layout_marginStart="10dp"
                     android:layout_marginEnd="10dp"
+                    android:background="@drawable/bg_level_medium"
                     android:drawableTop="@drawable/ic_level_2"
-                    android:text="@string/level_medium" />
+                    android:drawableTint="@color/level_medium_text"
+                    android:text="@string/level_medium"
+                    android:textColor="@color/level_medium_text" />
 
+                <!-- Difficile : rouge -->
                 <RadioButton
                     android:id="@+id/radioHard"
                     style="@style/LevelChip"
+                    android:background="@drawable/bg_level_hard"
                     android:drawableTop="@drawable/ic_level_3"
-                    android:text="@string/level_hard" />
+                    android:drawableTint="@color/level_hard_text"
+                    android:text="@string/level_hard"
+                    android:textColor="@color/level_hard_text" />
             </RadioGroup>
 
         </LinearLayout>
