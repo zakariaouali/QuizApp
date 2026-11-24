@@ -7,9 +7,12 @@
 -->
 <resources>
     <string name="app_name">QuizMaster</string>
+    <!-- Nom affiché à côté du logo, en deux couleurs -->
+    <string name="brand_part1">Quiz</string>
+    <string name="brand_part2">Master</string>
 
     <!-- Écran d'accueil -->
-    <string name="home_greeting">Bienvenue sur QuizMaster</string>
+    <string name="home_greeting">Bienvenue !</string>
     <string name="home_title">Prêt à relever le défi ?</string>
     <string name="label_pseudo">Qui joue ?</string>
     <string name="hint_pseudo">Ton pseudo</string>
