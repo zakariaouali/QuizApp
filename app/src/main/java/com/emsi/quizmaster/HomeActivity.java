@@ -179,6 +179,7 @@ public class HomeActivity extends AppCompatActivity {
 
     private void showAboutDialog() {
         new MaterialAlertDialogBuilder(this)
+                .setIcon(R.drawable.logo)
                 .setTitle(R.string.about_title)
                 .setMessage(R.string.about_message)
                 .setPositiveButton(R.string.btn_ok, null)

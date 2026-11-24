@@ -36,6 +36,9 @@
     <color name="cat_sport">#F2547D</color>
     <color name="cat_sport_dark">#CC3159</color>
 
+    <!-- Fond de l'icône de l'application (même bleu que le logo) -->
+    <color name="ic_launcher_bg">#2F54FB</color>
+
     <color name="error">#DC2626</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
