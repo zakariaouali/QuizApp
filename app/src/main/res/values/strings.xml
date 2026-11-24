@@ -9,23 +9,24 @@
     <string name="app_name">QuizMaster</string>
 
     <!-- Écran d'accueil -->
-    <string name="home_title">Prêt pour une nouvelle partie ?</string>
-    <string name="home_subtitle">Choisis un thème et un niveau, puis teste ta culture générale.</string>
-    <string name="label_pseudo">Ton pseudo</string>
-    <string name="hint_pseudo">Comment veux-tu t\'appeler ?</string>
-    <string name="label_category">Catégorie</string>
-    <string name="label_level">Niveau</string>
-    <string name="btn_play">Commencer la partie</string>
+    <string name="home_greeting">Bienvenue sur QuizMaster</string>
+    <string name="home_title">Prêt à relever le défi ?</string>
+    <string name="label_pseudo">Qui joue ?</string>
+    <string name="hint_pseudo">Ton pseudo</string>
+    <string name="avatar_empty">\?</string>
+    <string name="label_category">Choisis ton thème</string>
+    <string name="label_level">Choisis ton niveau</string>
+    <string name="btn_play">C\'est parti !</string>
 
     <!-- Catégories -->
     <string name="cat_histoire">Histoire</string>
     <string name="cat_geographie">Géographie</string>
     <string name="cat_sciences">Sciences</string>
     <string name="cat_sport">Sport</string>
-    <string name="cat_histoire_desc">Dates, empires, personnages</string>
+    <string name="cat_histoire_desc">Dates, empires, héros</string>
     <string name="cat_geographie_desc">Pays, capitales, reliefs</string>
     <string name="cat_sciences_desc">Physique, biologie, espace</string>
-    <string name="cat_sport_desc">Records, clubs, compétitions</string>
+    <string name="cat_sport_desc">Clubs, records, JO</string>
 
     <!-- Niveaux -->
     <string name="level_easy">Facile</string>

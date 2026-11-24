@@ -2,7 +2,7 @@
 <!--
  Projet : QuizMaster
  Fichier : styles.xml
- Description : Styles réutilisables (titres de section, cartes, niveaux)
+ Description : Styles réutilisables (titres de section, tuiles, niveaux)
  Responsable(s) :
  - AIT AHMAD OUALI Zakaria
 -->
@@ -13,83 +13,88 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">28dp</item>
-        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
         <item name="android:textColor">@color/ink</item>
-        <item name="android:textSize">15sp</item>
-        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
     </style>
 
-    <!-- Carte d'une catégorie (grille 2 x 2) -->
-    <style name="CategoryCard">
+    <!-- Tuile d'une catégorie (le fond 3D est donné dans le layout) -->
+    <style name="CategoryTile">
         <item name="android:layout_width">0dp</item>
-        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_height">150dp</item>
         <item name="android:layout_weight">1</item>
         <item name="android:clickable">true</item>
         <item name="android:focusable">true</item>
-        <item name="android:checkable">true</item>
-        <item name="cardBackgroundColor">@color/surface</item>
-        <item name="cardCornerRadius">16dp</item>
-        <item name="cardElevation">0dp</item>
-        <!-- Bordure fine, plus épaisse et noire quand la carte est cochée -->
-        <item name="strokeColor">@color/card_stroke</item>
-        <item name="strokeWidth">1.5dp</item>
-        <!-- Petite coche affichée en haut à droite quand la carte est cochée -->
-        <item name="checkedIcon">@drawable/ic_check_circle</item>
-        <item name="checkedIconTint">@color/ink</item>
-        <item name="checkedIconSize">22dp</item>
-        <item name="checkedIconMargin">12dp</item>
-        <item name="rippleColor">@color/field</item>
-        <!-- Pas de voile gris sur la carte cochée -->
-        <item name="cardForegroundColor">@android:color/transparent</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <!-- 4dp de plus en bas pour le bord 3D -->
+        <item name="android:paddingBottom">20dp</item>
     </style>
 
-    <!-- Contenu d'une carte -->
-    <style name="CategoryContent">
+    <!-- Icône blanche dans un cercle transparent (en haut à gauche de la tuile) -->
+    <style name="TileIcon">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/bg_icon_bubble</item>
+        <item name="android:padding">11dp</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="tint">@color/white</item>
+    </style>
+
+    <!-- Coche en haut à droite (visible seulement si la tuile est choisie) -->
+    <style name="TileCheck">
+        <item name="android:layout_width">26dp</item>
+        <item name="android:layout_height">26dp</item>
+        <item name="android:layout_gravity">top|end</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:src">@drawable/tile_check</item>
+        <item name="tint">@color/white</item>
+    </style>
+
+    <!-- Bloc texte en bas de la tuile -->
+    <style name="TileTexts">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">bottom</item>
         <item name="android:orientation">vertical</item>
-        <item name="android:padding">16dp</item>
     </style>
 
-    <!-- Carré arrondi contenant l'icône -->
-    <style name="CategoryIcon">
-        <item name="android:layout_width">44dp</item>
-        <item name="android:layout_height">44dp</item>
-        <item name="android:padding">10dp</item>
-        <item name="android:background">@drawable/bg_icon_square</item>
-    </style>
-
-    <!-- Nom d'une catégorie -->
-    <style name="CategoryName">
+    <style name="TileName">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:layout_marginTop">14dp</item>
-        <item name="android:textColor">@color/ink</item>
-        <item name="android:textSize">16sp</item>
-        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
     </style>
 
-    <!-- Petite description sous le nom -->
-    <style name="CategoryDesc">
+    <style name="TileDesc">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">2dp</item>
-        <item name="android:lines">2</item>
-        <item name="android:textColor">@color/text_secondary</item>
-        <item name="android:textSize">13sp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textColor">@color/white_soft</item>
+        <item name="android:textSize">12sp</item>
     </style>
 
-    <!-- Segment du sélecteur de niveau (RadioButton sans le rond) -->
-    <style name="LevelSegment">
+    <!-- Bouton de niveau (RadioButton sans le rond, avec des points de difficulté) -->
+    <style name="LevelChip">
         <item name="android:layout_width">0dp</item>
-        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_height">68dp</item>
         <item name="android:layout_weight">1</item>
         <item name="android:button">@null</item>
-        <item name="android:background">@drawable/bg_segment</item>
+        <item name="android:background">@drawable/bg_level_chip</item>
         <item name="android:gravity">center</item>
-        <item name="android:textColor">@color/segment_text</item>
-        <item name="android:textSize">14sp</item>
-        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:drawablePadding">6dp</item>
+        <item name="android:drawableTint">@color/level_text</item>
+        <item name="android:textColor">@color/level_text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
     </style>
 
 </resources>

@@ -2,8 +2,8 @@
  * Projet : QuizMaster
  * Fichier : HomeActivity.java
  * Description : Interface d'accueil. Le joueur saisit son pseudo, choisit une catégorie
- *               et un niveau, puis lance la partie (bouton « Commencer la partie »). Le menu d'options donne accès au
- *               classement, au profil et à la rubrique « À propos ».
+ *               et un niveau, puis lance la partie (bouton « C'est parti ! »).
+ *               Le menu d'options donne accès au classement, au profil et à « À propos ».
  * Responsable(s) :
  * - AIT AHMAD OUALI Zakaria
  */
@@ -11,12 +11,16 @@ package com.emsi.quizmaster;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.text.Editable;
+import android.text.TextWatcher;
 import android.view.Menu;
 import android.view.MenuItem;
+import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.OnBackPressedCallback;
@@ -24,15 +28,15 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.android.material.appbar.MaterialToolbar;
-import com.google.android.material.card.MaterialCardView;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
 public class HomeActivity extends AppCompatActivity {
 
     // Composants de l'interface
     private EditText editPseudo;
+    private TextView textAvatar;
     private RadioGroup radioLevel;
-    private MaterialCardView[] categoryCards;
+    private View[] categoryTiles;
 
     // Catégorie choisie par le joueur (null tant qu'il n'a rien choisi)
     private String selectedCategory = null;
@@ -48,25 +52,40 @@ public class HomeActivity extends AppCompatActivity {
 
         // 2. Récupérer les composants
         editPseudo = findViewById(R.id.editPseudo);
+        textAvatar = findViewById(R.id.textAvatar);
         radioLevel = findViewById(R.id.radioLevel);
         Button btnPlay = findViewById(R.id.btnPlay);
 
-        MaterialCardView cardHistoire = findViewById(R.id.cardHistoire);
-        MaterialCardView cardGeographie = findViewById(R.id.cardGeographie);
-        MaterialCardView cardSciences = findViewById(R.id.cardSciences);
-        MaterialCardView cardSport = findViewById(R.id.cardSport);
-        categoryCards = new MaterialCardView[]{cardHistoire, cardGeographie, cardSciences, cardSport};
+        View tileHistoire = findViewById(R.id.tileHistoire);
+        View tileGeographie = findViewById(R.id.tileGeographie);
+        View tileSciences = findViewById(R.id.tileSciences);
+        View tileSport = findViewById(R.id.tileSport);
+        categoryTiles = new View[]{tileHistoire, tileGeographie, tileSciences, tileSport};
 
-        // 3. Clic sur une carte = choisir la catégorie
-        cardHistoire.setOnClickListener(v -> selectCategory(cardHistoire, R.string.cat_histoire));
-        cardGeographie.setOnClickListener(v -> selectCategory(cardGeographie, R.string.cat_geographie));
-        cardSciences.setOnClickListener(v -> selectCategory(cardSciences, R.string.cat_sciences));
-        cardSport.setOnClickListener(v -> selectCategory(cardSport, R.string.cat_sport));
+        // 3. Clic sur une tuile = choisir la catégorie
+        tileHistoire.setOnClickListener(v -> selectCategory(tileHistoire, R.string.cat_histoire));
+        tileGeographie.setOnClickListener(v -> selectCategory(tileGeographie, R.string.cat_geographie));
+        tileSciences.setOnClickListener(v -> selectCategory(tileSciences, R.string.cat_sciences));
+        tileSport.setOnClickListener(v -> selectCategory(tileSport, R.string.cat_sport));
 
-        // 4. Clic sur « Jouer »
+        // 4. L'avatar affiche la première lettre du pseudo pendant la saisie
+        editPseudo.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) { }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) { }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+                updateAvatar(s.toString().trim());
+            }
+        });
+
+        // 5. Clic sur « C'est parti ! »
         btnPlay.setOnClickListener(v -> startGame());
 
-        // 5. Bouton retour du téléphone : demander confirmation avant de quitter
+        // 6. Bouton retour du téléphone : demander confirmation avant de quitter
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override
             public void handleOnBackPressed() {
@@ -76,14 +95,25 @@ public class HomeActivity extends AppCompatActivity {
     }
 
     /**
-     * Coche la carte choisie et décoche les autres.
-     * L'apparence (bordure noire + coche) est définie dans le style CategoryCard.
+     * Sélectionne la tuile choisie et désélectionne les autres.
+     * L'apparence (contour noir + coche) est définie dans les fichiers drawable bg_tile_*.xml.
      */
-    private void selectCategory(MaterialCardView selectedCard, int categoryNameRes) {
+    private void selectCategory(View selectedTile, int categoryNameRes) {
         selectedCategory = getString(categoryNameRes);
 
-        for (MaterialCardView card : categoryCards) {
-            card.setChecked(card == selectedCard);
+        for (View tile : categoryTiles) {
+            tile.setSelected(tile == selectedTile);
+        }
+    }
+
+    /**
+     * Affiche la première lettre du pseudo dans l'avatar (ou « ? » si le pseudo est vide).
+     */
+    private void updateAvatar(String pseudo) {
+        if (pseudo.isEmpty()) {
+            textAvatar.setText(R.string.avatar_empty);
+        } else {
+            textAvatar.setText(pseudo.substring(0, 1).toUpperCase());
         }
     }
 

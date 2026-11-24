@@ -2,7 +2,7 @@
 <!--
  Projet : QuizMaster
  Fichier : bg_input.xml
- Description : Fond du champ de saisie : gris clair, bordure noire quand il est actif
+ Description : Fond du champ de saisie : gris clair, bordure bleue quand il est actif
  Responsable(s) :
  - AIT AHMAD OUALI Zakaria
 -->
@@ -10,14 +10,15 @@
     <item android:state_focused="true">
         <shape android:shape="rectangle">
             <solid android:color="@color/surface" />
-            <stroke android:width="1.5dp" android:color="@color/ink" />
-            <corners android:radius="12dp" />
+            <stroke android:width="2dp" android:color="@color/primary" />
+            <corners android:radius="16dp" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <solid android:color="@color/field" />
-            <corners android:radius="12dp" />
+            <stroke android:width="2dp" android:color="@color/field" />
+            <corners android:radius="16dp" />
         </shape>
     </item>
 </selector>

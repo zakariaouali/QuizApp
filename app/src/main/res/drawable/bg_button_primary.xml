@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_button_primary.xml
+ Description : Bouton principal 3D bleu (s'enfonce quand on appuie)
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item android:top="4dp">
+                <shape><solid android:color="@color/primary" /><corners android:radius="16dp" /></shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape><solid android:color="@color/primary_dark" /><corners android:radius="16dp" /></shape>
+            </item>
+            <item android:bottom="4dp">
+                <shape><solid android:color="@color/primary" /><corners android:radius="16dp" /></shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : tile_check.xml
+ Description : Coche visible seulement sur la tuile choisie
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_check_circle" android:state_selected="true" />
+    <item android:drawable="@android:color/transparent" />
+</selector>

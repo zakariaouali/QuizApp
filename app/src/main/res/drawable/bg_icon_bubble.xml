@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_icon_bubble.xml
+ Description : Cercle blanc transparent derrière l'icône d'une tuile
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/white_circle" />
+</shape>

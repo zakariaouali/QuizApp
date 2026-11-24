@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_tile_sciences.xml
+ Description : Tuile 3D de la catégorie Sciences (s'enfonce quand on appuie, contour noir quand elle est choisie)
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Appui : la tuile descend de 4dp (le bord 3D disparaît) -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <item android:top="4dp">
+                <shape><solid android:color="@color/cat_sciences" /><corners android:radius="20dp" /></shape>
+            </item>
+        </layer-list>
+    </item>
+    <!-- Choisie : contour noir autour de la tuile -->
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <shape><solid android:color="@color/ink" /><corners android:radius="23dp" /></shape>
+            </item>
+            <item android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="3dp">
+                <shape><solid android:color="@color/cat_sciences_dark" /><corners android:radius="20dp" /></shape>
+            </item>
+            <item android:left="3dp" android:top="3dp" android:right="3dp" android:bottom="7dp">
+                <shape><solid android:color="@color/cat_sciences" /><corners android:radius="20dp" /></shape>
+            </item>
+        </layer-list>
+    </item>
+    <!-- Normal : couleur + bord foncé de 4dp en bas -->
+    <item>
+        <layer-list>
+            <item>
+                <shape><solid android:color="@color/cat_sciences_dark" /><corners android:radius="20dp" /></shape>
+            </item>
+            <item android:bottom="4dp">
+                <shape><solid android:color="@color/cat_sciences" /><corners android:radius="20dp" /></shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

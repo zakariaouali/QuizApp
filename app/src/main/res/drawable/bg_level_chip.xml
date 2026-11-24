@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_level_chip.xml
+ Description : Bouton de niveau 3D : bleu clair quand il est choisi, blanc sinon
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Niveau choisi -->
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape><solid android:color="@color/primary" /><corners android:radius="16dp" /></shape>
+            </item>
+            <item android:bottom="4dp">
+                <shape>
+                    <solid android:color="@color/primary_soft" />
+                    <stroke android:width="2dp" android:color="@color/primary" />
+                    <corners android:radius="16dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <!-- Niveau non choisi -->
+    <item>
+        <layer-list>
+            <item>
+                <shape><solid android:color="@color/border_dark" /><corners android:radius="16dp" /></shape>
+            </item>
+            <item android:bottom="4dp">
+                <shape>
+                    <solid android:color="@color/surface" />
+                    <stroke android:width="2dp" android:color="@color/border" />
+                    <corners android:radius="16dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>
