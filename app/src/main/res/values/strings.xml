@@ -1,0 +1,58 @@
+<!--
+ Projet : QuizMaster
+ Fichier : strings.xml
+ Description : Tous les textes affichés dans l'application
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<resources>
+    <string name="app_name">QuizMaster</string>
+
+    <!-- Écran d'accueil -->
+    <string name="home_title">Prêt pour une nouvelle partie ?</string>
+    <string name="home_subtitle">Choisis un thème et un niveau, puis teste ta culture générale.</string>
+    <string name="label_pseudo">Ton pseudo</string>
+    <string name="hint_pseudo">Comment veux-tu t\'appeler ?</string>
+    <string name="label_category">Catégorie</string>
+    <string name="label_level">Niveau</string>
+    <string name="btn_play">Commencer la partie</string>
+
+    <!-- Catégories -->
+    <string name="cat_histoire">Histoire</string>
+    <string name="cat_geographie">Géographie</string>
+    <string name="cat_sciences">Sciences</string>
+    <string name="cat_sport">Sport</string>
+    <string name="cat_histoire_desc">Dates, empires, personnages</string>
+    <string name="cat_geographie_desc">Pays, capitales, reliefs</string>
+    <string name="cat_sciences_desc">Physique, biologie, espace</string>
+    <string name="cat_sport_desc">Records, clubs, compétitions</string>
+
+    <!-- Niveaux -->
+    <string name="level_easy">Facile</string>
+    <string name="level_medium">Moyen</string>
+    <string name="level_hard">Difficile</string>
+
+    <!-- Messages d'erreur -->
+    <string name="error_pseudo">Entre ton pseudo pour jouer</string>
+    <string name="error_category">Choisis une catégorie</string>
+
+    <!-- Menu d'options -->
+    <string name="menu_leaderboard">Classement</string>
+    <string name="menu_profile">Mon profil</string>
+    <string name="menu_about">À propos</string>
+
+    <!-- Boîtes de dialogue -->
+    <string name="about_title">À propos de QuizMaster</string>
+    <string name="about_message">QuizMaster est un jeu de culture générale : choisis une catégorie et un niveau, réponds aux questions et grimpe dans le classement.\n\nProjet de Développement Mobile – EMSI 2026-2027.</string>
+    <string name="quit_title">Quitter QuizMaster ?</string>
+    <string name="quit_message">Ta progression dans cette session ne sera pas conservée.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_quit">Quitter</string>
+    <string name="btn_cancel">Annuler</string>
+
+    <!-- Écrans des autres membres (temporaires) -->
+    <string name="title_quiz">Partie de quiz</string>
+    <string name="title_leaderboard">Classement</string>
+    <string name="title_profile">Mon profil</string>
+    <string name="coming_soon">Écran en cours de développement</string>
+</resources>

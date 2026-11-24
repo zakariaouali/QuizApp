@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_segment_group.xml
+ Description : Fond gris du sélecteur de niveau
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/field" />
+    <corners android:radius="12dp" />
+</shape>

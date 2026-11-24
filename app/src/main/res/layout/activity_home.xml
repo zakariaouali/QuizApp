@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : activity_home.xml
+ Description : Interface graphique d'accueil (pseudo, catégorie, niveau, bouton Commencer)
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Barre d'outils avec le titre et le menu d'options -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/QuizToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:title="@string/app_name" />
+
+    <!-- Contenu défilant (utile en mode paysage) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <!-- ===== En-tête ===== -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="-0.01"
+                android:text="@string/home_title"
+                android:textColor="@color/ink"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="2dp"
+                android:text="@string/home_subtitle"
+                android:textColor="@color/text_secondary"
+                android:textSize="15sp" />
+
+            <!-- ===== Pseudo ===== -->
+            <TextView
+                style="@style/SectionLabel"
+                android:text="@string/label_pseudo" />
+
+            <EditText
+                android:id="@+id/editPseudo"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:autofillHints="username"
+                android:background="@drawable/bg_input"
+                android:hint="@string/hint_pseudo"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLength="20"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/ink"
+                android:textColorHint="@color/text_hint"
+                android:textSize="16sp" />
+
+            <!-- ===== Catégories : grille de 2 x 2 cartes ===== -->
+            <TextView
+                style="@style/SectionLabel"
+                android:text="@string/label_category" />
+
+            <!-- Ligne 1 : Histoire + Géographie -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardHistoire"
+                    style="@style/CategoryCard"
+                    android:layout_marginEnd="6dp">
+
+                    <LinearLayout style="@style/CategoryContent">
+
+                        <ImageView
+                            style="@style/CategoryIcon"
+                            android:backgroundTint="@color/cat_histoire_bg"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_histoire"
+                            app:tint="@color/cat_histoire" />
+
+                        <TextView
+                            style="@style/CategoryName"
+                            android:text="@string/cat_histoire" />
+
+                        <TextView
+                            style="@style/CategoryDesc"
+                            android:text="@string/cat_histoire_desc" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardGeographie"
+                    style="@style/CategoryCard"
+                    android:layout_marginStart="6dp">
+
+                    <LinearLayout style="@style/CategoryContent">
+
+                        <ImageView
+                            style="@style/CategoryIcon"
+                            android:backgroundTint="@color/cat_geographie_bg"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_geographie"
+                            app:tint="@color/cat_geographie" />
+
+                        <TextView
+                            style="@style/CategoryName"
+                            android:text="@string/cat_geographie" />
+
+                        <TextView
+                            style="@style/CategoryDesc"
+                            android:text="@string/cat_geographie_desc" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- Ligne 2 : Sciences + Sport -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardSciences"
+                    style="@style/CategoryCard"
+                    android:layout_marginEnd="6dp">
+
+                    <LinearLayout style="@style/CategoryContent">
+
+                        <ImageView
+                            style="@style/CategoryIcon"
+                            android:backgroundTint="@color/cat_sciences_bg"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_sciences"
+                            app:tint="@color/cat_sciences" />
+
+                        <TextView
+                            style="@style/CategoryName"
+                            android:text="@string/cat_sciences" />
+
+                        <TextView
+                            style="@style/CategoryDesc"
+                            android:text="@string/cat_sciences_desc" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardSport"
+                    style="@style/CategoryCard"
+                    android:layout_marginStart="6dp">
+
+                    <LinearLayout style="@style/CategoryContent">
+
+                        <ImageView
+                            style="@style/CategoryIcon"
+                            android:backgroundTint="@color/cat_sport_bg"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_sport"
+                            app:tint="@color/cat_sport" />
+
+                        <TextView
+                            style="@style/CategoryName"
+                            android:text="@string/cat_sport" />
+
+                        <TextView
+                            style="@style/CategoryDesc"
+                            android:text="@string/cat_sport_desc" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- ===== Niveau : sélecteur segmenté (3 RadioButton) ===== -->
+            <TextView
+                style="@style/SectionLabel"
+                android:text="@string/label_level" />
+
+            <RadioGroup
+                android:id="@+id/radioLevel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_segment_group"
+                android:checkedButton="@id/radioEasy"
+                android:orientation="horizontal"
+                android:padding="4dp">
+
+                <RadioButton
+                    android:id="@+id/radioEasy"
+                    style="@style/LevelSegment"
+                    android:text="@string/level_easy" />
+
+                <RadioButton
+                    android:id="@+id/radioMedium"
+                    style="@style/LevelSegment"
+                    android:text="@string/level_medium" />
+
+                <RadioButton
+                    android:id="@+id/radioHard"
+                    style="@style/LevelSegment"
+                    android:text="@string/level_hard" />
+            </RadioGroup>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- ===== Bouton principal, toujours visible en bas ===== -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPlay"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/ink"
+        android:fontFamily="sans-serif-medium"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/btn_play"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:cornerRadius="14dp"
+        app:icon="@drawable/ic_arrow_forward"
+        app:iconGravity="textEnd"
+        app:iconPadding="10dp"
+        app:iconTint="@color/white" />
+
+</LinearLayout>

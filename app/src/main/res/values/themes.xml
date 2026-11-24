@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : themes.xml
+ Description : Thème clair appliqué à toute l'application
+ Responsable(s) :
+ - AIT AHMAD OUALI Zakaria
+-->
+<resources>
+
+    <style name="Theme.QuizMaster" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ink</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/ink</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <!-- Barre d'état claire avec des icônes sombres -->
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+    </style>
+
+    <!-- Style commun des barres d'outils (Toolbar) -->
+    <style name="QuizToolbar">
+        <item name="android:background">@color/bg</item>
+        <item name="titleTextColor">@color/ink</item>
+        <item name="titleTextAppearance">@style/ToolbarTitle</item>
+    </style>
+
+    <style name="ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+</resources>
