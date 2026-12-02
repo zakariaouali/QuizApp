@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_color_choice.xml
+ Description : Contour d'une couleur d'avatar (visible seulement si elle est choisie)
+ Responsable(s) :
+ - Fatima Ezzahra Azeroual
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <stroke android:width="3dp" android:color="@color/ink" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+</selector>

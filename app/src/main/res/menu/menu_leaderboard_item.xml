@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : menu_leaderboard_item.xml
+ Description : Menu contextuel (PopupMenu) affiché quand on appuie sur un joueur du classement
+ Responsable(s) :
+ - AGHAMRI Badreddine
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_details"
+        android:title="@string/menu_player_details" />
+
+    <item
+        android:id="@+id/action_view_profile"
+        android:title="@string/menu_player_profile" />
+
+</menu>

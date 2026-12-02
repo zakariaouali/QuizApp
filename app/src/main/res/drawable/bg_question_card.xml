@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_question_card.xml
+ Description : Carte de la question
+ Responsable(s) :
+ - Fatima Ezzahra Azeroual
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape><solid android:color="@color/primary_dark" /><corners android:radius="20dp" /></shape>
+    </item>
+    <item android:bottom="4dp">
+        <shape><solid android:color="@color/primary" /><corners android:radius="20dp" /></shape>
+    </item>
+</layer-list>

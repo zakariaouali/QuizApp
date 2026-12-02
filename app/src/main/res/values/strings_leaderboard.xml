@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : strings_leaderboard.xml
+ Description : Textes de l'écran Classement
+ Responsable(s) :
+ - AGHAMRI Badreddine
+-->
+<resources>
+    <string name="filter_all_categories">Toutes les catégories</string>
+    <string name="filter_all_levels">Tous les niveaux</string>
+    <string name="leaderboard_empty">Aucun résultat pour ces filtres</string>
+    <string name="btn_home">Accueil</string>
+    <string name="menu_player_details">Voir le détail</string>
+    <string name="menu_player_profile">Voir le profil</string>
+    <string name="detail_message">Score : %1$d pts\nCatégorie : %2$s\nNiveau : %3$s\nDate : %4$s</string>
+    <string name="new_score_added">Ton score a été ajouté au classement</string>
+
+    <plurals name="leaderboard_count">
+        <item quantity="one">%d résultat</item>
+        <item quantity="other">%d résultats</item>
+    </plurals>
+</resources>

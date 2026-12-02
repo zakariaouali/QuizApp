@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : colors_leaderboard.xml
+ Description : Couleurs du podium du classement
+ Responsable(s) :
+ - AGHAMRI Badreddine
+-->
+<resources>
+    <color name="rank_gold">#F5B301</color>
+    <color name="rank_silver">#9CA3AF</color>
+    <color name="rank_bronze">#D9822B</color>
+</resources>

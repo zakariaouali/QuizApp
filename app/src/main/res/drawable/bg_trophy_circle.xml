@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_trophy_circle.xml
+ Description : Cercle du trophée
+ Responsable(s) :
+ - Fatima Ezzahra Azeroual
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval"><solid android:color="@color/primary_dark" /></shape>
+    </item>
+    <item android:bottom="5dp">
+        <shape android:shape="oval"><solid android:color="@color/primary" /></shape>
+    </item>
+</layer-list>

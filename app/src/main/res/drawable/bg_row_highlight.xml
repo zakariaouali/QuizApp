@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_row_highlight.xml
+ Description : Fond de la ligne du joueur qui vient de terminer une partie
+ Responsable(s) :
+ - AGHAMRI Badreddine
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/primary_soft" />
+    <stroke android:width="2dp" android:color="@color/primary" />
+    <corners android:radius="16dp" />
+</shape>

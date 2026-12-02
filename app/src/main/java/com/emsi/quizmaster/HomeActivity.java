@@ -24,6 +24,8 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.OnBackPressedCallback;
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -40,6 +42,16 @@ public class HomeActivity extends AppCompatActivity {
 
     // Catégorie choisie par le joueur (null tant qu'il n'a rien choisi)
     private String selectedCategory = null;
+
+    private final ActivityResultLauncher<Intent> profileLauncher = registerForActivityResult(
+            new ActivityResultContracts.StartActivityForResult(), result -> {
+                if (result.getResultCode() == RESULT_OK && result.getData() != null) {
+                    String newPseudo = result.getData().getStringExtra(Keys.EXTRA_PSEUDO);
+                    if (newPseudo != null) {
+                        editPseudo.setText(newPseudo);
+                    }
+                }
+            });
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -167,7 +179,7 @@ public class HomeActivity extends AppCompatActivity {
         } else if (id == R.id.action_profile) {
             Intent intent = new Intent(this, ProfileActivity.class);
             intent.putExtra(Keys.EXTRA_PSEUDO, editPseudo.getText().toString().trim());
-            startActivity(intent);
+            profileLauncher.launch(intent);
             return true;
         } else if (id == R.id.action_about) {
             showAboutDialog();

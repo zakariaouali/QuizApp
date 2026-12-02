@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_rank.xml
+ Description : Cercle du rang dans le classement (coloré par le code pour le podium)
+ Responsable(s) :
+ - AGHAMRI Badreddine
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/field" />
+</shape>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : menu_quiz.xml
+ Description : Menu de la partie de quiz (Quitter)
+ Responsable(s) :
+ - Fatima Ezzahra Azeroual
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_quit"
+        android:title="@string/menu_quit"
+        app:showAsAction="always" />
+
+</menu>

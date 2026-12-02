@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : QuizMaster
+ Fichier : bg_chip.xml
+ Description : Fond du score et du chronomètre
+ Responsable(s) :
+ - Fatima Ezzahra Azeroual
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/field" />
+    <corners android:radius="20dp" />
+</shape>

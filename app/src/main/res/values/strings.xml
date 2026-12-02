@@ -63,4 +63,24 @@
     <string name="title_leaderboard">Classement</string>
     <string name="title_profile">Mon profil</string>
     <string name="coming_soon">Écran en cours de développement</string>
+
+    <string name="quiz_progress">Question %1$d/%2$d</string>
+    <string name="quiz_score">%1$d pts</string>
+    <string name="quiz_timer">%1$d s</string>
+    <string name="quiz_meta">%1$s - %2$s</string>
+    <string name="label_answers">Choisis ta réponse</string>
+    <string name="menu_quit">Quitter</string>
+    <string name="quiz_quit_title">Quitter la partie ?</string>
+    <string name="quiz_quit_message">Ta progression et ton score seront perdus.</string>
+    <string name="btn_continue">Continuer</string>
+    <string name="quiz_time_up">Temps écoulé !</string>
+    <string name="title_result">Résultat</string>
+    <string name="result_excellent">Excellent %1$s !</string>
+    <string name="result_good">Bravo %1$s !</string>
+    <string name="result_low">Courage %1$s !</string>
+    <string name="result_points">pts</string>
+    <string name="label_good_answers">Bonnes réponses</string>
+    <string name="label_bad_answers">Mauvaises réponses</string>
+    <string name="btn_replay">Rejouer</string>
+    <string name="btn_see_leaderboard">Voir le classement</string>
 </resources>
